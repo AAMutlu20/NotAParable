@@ -1,0 +1,2 @@
+# NotAParable
+Stanley parable thing
